@@ -1,8 +1,5 @@
 # Auto Job Agent — full logic
 
-The Muse Space itself is a hosted full-stack app whose source cannot be
-exported as one file, so `auto_job_agent.py` is a complete standalone
-replica of its logic (tested: `python3 auto_job_agent.py demo`).
 
 ## Flow
 1. **Search every 3 hours** — LinkedIn, Naukri, Indeed, Glassdoor, company
